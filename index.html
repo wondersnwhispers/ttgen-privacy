@@ -59,11 +59,33 @@
   <body>
     <main>
       <h1>Privacy policy — Explain This</h1>
-      <p class="meta">Last updated: 10 November 2026</p>
+      <p class="meta">Last updated: 2 December 2026</p>
+      <p class="meta">
+        The primary copy of this policy lives at
+        <a href="https://awdo.solutions/ttgen/docs/">https://awdo.solutions/ttgen/docs/</a>.
+      </p>
       <p>
         Explain This is a Chrome extension that explains text you highlight on a web page. It is made by
         <a href="https://github.com/wondersnwhispers/ttgen">wondersnwhispers</a>.
       </p>
+
+      <h2>In short</h2>
+      <ul>
+        <li>
+          When you look something up, the text you highlighted goes to Wikipedia or the dictionary
+          (Wiktionary). Related words on a dictionary result go to Datamuse.
+        </li>
+        <li>
+          That text goes to an AI provider (Google Gemini or OpenAI) only if you add your own API
+          key. The key is sent only to that provider. If you never add a key, nothing is sent to
+          Google or OpenAI.
+        </li>
+        <li>
+          Your settings and any API key you add are stored on this device in
+          <code>chrome.storage</code>, along with cached explanations. We do not receive them.
+        </li>
+        <li>There is no tracking, analytics, or sale of your data.</li>
+      </ul>
       <p>
         The developers do not run an Explain This server or user accounts. We do not receive your API
         keys, lookups, browsing history, or settings.
@@ -119,10 +141,35 @@
       </p>
 
       <h2>Permissions</h2>
-      <p>
-        Chrome asks for storage, so keys and settings can stay on this device, and for permission to
-        run on web pages, so the explanation can appear next to what you highlighted.
-      </p>
+      <p>Chrome asks for four permissions. Here is what each one is for.</p>
+      <ul>
+        <li>
+          <strong>Storage.</strong> Settings and any API key you add are saved in
+          <code>chrome.storage</code> on this device, with cached explanations, so they are still
+          there the next time you open the browser. They are not uploaded to us. Uninstalling the
+          extension removes them.
+        </li>
+        <li>
+          <strong>Scripting.</strong> After you install or update the extension, it puts the
+          tooltip script back into web pages you already have open, so those tabs work without a
+          refresh.
+        </li>
+        <li>
+          <strong>Tabs.</strong> This reaches the tab where you highlighted text, sends spelling
+          suggestions and related words back to that tab, opens a source page when you ask (for
+          example a Wikipedia article), and finds ordinary tabs that are already open after an
+          install or update.
+        </li>
+        <li>
+          <strong>Sites you visit (<code>&lt;all_urls&gt;</code>).</strong> The tooltip has to run
+          on ordinary websites so an explanation can appear next to text you highlight. In
+          Chrome’s install prompt this appears as permission to read and change all your data on
+          all websites. The extension uses that access to read the text you highlight (and a short
+          nearby sentence, if you turn surrounding context on) and to place the explanation on the
+          page. It does not run on browser pages such as <code>chrome://</code> or the Chrome Web
+          Store. It does not collect the full page, cookies, or passwords.
+        </li>
+      </ul>
 
       <h2>Children</h2>
       <p>Explain This is not directed at children under 13.</p>
@@ -136,8 +183,7 @@
       <h2>Contact</h2>
       <p>
         Questions about this policy:
-        <a href="https://github.com/wondersnwhispers/ttgen/issues">open an issue</a> on the ttgen
-        repository.
+        <a href="mailto:contact@awdo.solutions">contact@awdo.solutions</a>.
       </p>
     </main>
   </body>
